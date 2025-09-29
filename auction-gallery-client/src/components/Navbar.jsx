@@ -1,6 +1,7 @@
 import React from 'react';
 import { IoNotificationsSharp } from "react-icons/io5";
 import { NavLink } from 'react-router';
+import CategoriesPage from './categories/Categories';
 const Navbar = () => {
   return (
     <div className="navbar bg-base-100 shadow-sm px-4">
@@ -14,7 +15,10 @@ const Navbar = () => {
         <ul className="flex space-x-8 font-medium text-base">
           <NavLink to="/" className="hover:text-[#FFD337] cursor-pointer"><li>Home</li></NavLink>
           <NavLink to="/auctionsection" className="hover:text-[#FFD337] cursor-pointer"><li>Auctions</li></NavLink>
-          <li className="hover:text-[#FFD337] cursor-pointer">Categories</li>
+          <NavLink to="/CategoriesPage" className="hover:text-[#FFD337] cursor-pointer">
+  <li>Categories</li>
+</NavLink>
+
           <li className="hover:text-[#FFD337] cursor-pointer">How it works</li>
         </ul>
       </div>
