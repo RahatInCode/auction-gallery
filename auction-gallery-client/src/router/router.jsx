@@ -4,6 +4,8 @@ import Home from "../components/Home/Home";
 import AuctionSection from "../components/auction/AuctionSection";
 import CategoriesPage from "../components/categories/Categories";
 import CreateAuctionPage from "../components/create-auction/CreateAuction";
+import MyBidsPage from "../components/my-bids/Mybids";
+import HowItWorksPage from "../components/howItWorks/HowItWorks";
 
 export const router = createBrowserRouter([
   {
@@ -25,6 +27,14 @@ export const router = createBrowserRouter([
       {
         path: "create-auction",
         element:<CreateAuctionPage />
+      },
+      {
+        path:"my-bids",
+        element:<MyBidsPage />
+      },
+      {
+        path: "how-it-works",
+        element:<HowItWorksPage />
       }
     ],
   },
