@@ -3,6 +3,7 @@ import MainLayout from "../layout/MainLayout";
 import Home from "../components/Home/Home";
 import AuctionSection from "../components/auction/AuctionSection";
 import CategoriesPage from "../components/categories/Categories";
+import CreateAuctionPage from "../components/create-auction/CreateAuction";
 
 export const router = createBrowserRouter([
   {
@@ -21,6 +22,10 @@ export const router = createBrowserRouter([
         path: "categories",
         element: <CategoriesPage />, // ✅ fixed
       },
+      {
+        path: "create-auction",
+        element:<CreateAuctionPage />
+      }
     ],
   },
 ]);
