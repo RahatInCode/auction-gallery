@@ -7,8 +7,7 @@ import {
   Shield, 
   Zap, 
   CreditCard, 
-  CheckCircle, 
-  Icon
+  CheckCircle
 } from 'lucide-react';
 import gsap from 'gsap';
 
@@ -69,7 +68,7 @@ const StepCard = ({ number, icon: Icon, title, description, delay }) => {
 
 
 // Feature Card Component
-const FeatureCard = ({ icon:  title, description }) => {
+const FeatureCard = ({ icon: Icon, title, description }) => {
   const cardRef = useRef(null);
 
   return (
